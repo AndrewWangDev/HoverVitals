@@ -1,4 +1,4 @@
-# Toolkit
+# HoverVitals
 
 A lightweight, native always-on-top Windows system monitor built with **Tauri v2**, **Rust**, **React 19**, **TypeScript**, and **Tailwind CSS v4**.
 
