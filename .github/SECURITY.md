@@ -1,15 +1,15 @@
 # Security Policy
 
-The Toolkit development team takes the security and integrity of our open-source software seriously. This document outlines how to report vulnerabilities and our coordinated disclosure practices.
+The HoverVitals development team takes the security and integrity of our open-source software seriously. This document outlines how to report vulnerabilities and our coordinated disclosure practices.
 
 ## Supported Versions
 
-Only the latest release of Toolkit receives active security updates and vulnerability patches.
+Only the latest release of HoverVitals receives active security updates and vulnerability patches.
 
 | Version | Supported          |
 | :------ | :----------------- |
-| 2.3.x   | :white_check_mark: |
-| < 2.3.0 | :x:                |
+| 2.4.x   | :white_check_mark: |
+| < 2.4.0 | :x:                |
 
 ## Reporting a Vulnerability
 
@@ -18,9 +18,9 @@ Only the latest release of Toolkit receives active security updates and vulnerab
 If you discover a security issue or potential vulnerability in this repository, please report it privately:
 
 1. **GitHub Private Vulnerability Reporting (Preferred)**:
-   Navigate to the [Security Advisories](https://github.com/AndrewWangDev/Monitor_Tool/security/advisories) tab of this repository and click **"Report a vulnerability"**.
+   Navigate to the [Security Advisories](https://github.com/AndrewWangDev/HoverVitals/security/advisories) tab of this repository and click **"Report a vulnerability"**.
 2. **Direct Security Contact**:
-   Alternatively, email the maintainer directly at [me@andrewwangdev.com](mailto:me@andrewwangdev.com) with the subject line `[SECURITY] Potential Vulnerability in Toolkit`.
+   Alternatively, email the maintainer directly at [me@andrewwangdev.com](mailto:me@andrewwangdev.com) with the subject line `[SECURITY] Potential Vulnerability in HoverVitals`.
 
 ### What to Include in Your Report
 To help us investigate effectively, please provide:

@@ -18,7 +18,7 @@ export interface VisibleMetricsState {
   battery: boolean;
 }
 
-export const STORAGE_KEY_METRICS = "toolkit_visible_metrics";
+export const STORAGE_KEY_METRICS = "hovervitals_visible_metrics";
 
 export const DEFAULT_METRICS_VISIBILITY: VisibleMetricsState = {
   cpu: true,

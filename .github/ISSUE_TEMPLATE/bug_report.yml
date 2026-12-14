@@ -1,5 +1,5 @@
 name: 🐛 Bug Report
-description: Create a report to help us improve Toolkit
+description: Create a report to help us improve HoverVitals
 title: "[Bug]: "
 labels: ["bug"]
 body:
@@ -7,13 +7,13 @@ body:
     attributes:
       value: |
         Thank you for reporting an issue! Please search existing issues first to avoid duplicates.
-        *If you are reporting a security vulnerability, please do NOT use this form; refer to our [Security Policy](https://github.com/AndrewWangDev/Monitor_Tool/security/policy) instead.*
+        *If you are reporting a security vulnerability, please do NOT use this form; refer to our [Security Policy](https://github.com/AndrewWangDev/HoverVitals/security/policy) instead.*
   - type: input
     id: version
     attributes:
-      label: Toolkit Version
-      description: What version of Toolkit are you running? (e.g. 2.3.0 or commit hash)
-      placeholder: "2.3.0"
+      label: HoverVitals Version
+      description: What version of HoverVitals are you running? (e.g. 2.4.0 or commit hash)
+      placeholder: "2.4.0"
     validations:
       required: true
   - type: dropdown
@@ -40,7 +40,7 @@ body:
       label: Steps to Reproduce
       description: Step-by-step instructions to reproduce the issue.
       placeholder: |
-        1. Launch Toolkit
+        1. Launch HoverVitals
         2. Drag window to secondary display
         3. Click Settings
         4. Observe behavior

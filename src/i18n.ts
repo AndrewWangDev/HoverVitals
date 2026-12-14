@@ -1,6 +1,6 @@
 export type Language = "en" | "zh";
 
-export const STORAGE_KEY_LANGUAGE = "toolkit_language";
+export const STORAGE_KEY_LANGUAGE = "hovervitals_language";
 
 export interface TranslationDictionary {
   cpuUsage: string;

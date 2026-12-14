@@ -191,7 +191,7 @@ fn set_tray_language(lang: String, tray_state: State<TrayMenuState>) {
     let (show_text, quit_text) = if lang == "zh" {
         ("显示悬浮窗", "退出程序")
     } else {
-        ("Show Widget", "Quit Toolkit")
+        ("Show Widget", "Quit HoverVitals")
     };
     let _ = tray_state.show_item.set_text(show_text);
     let _ = tray_state.quit_item.set_text(quit_text);
@@ -232,7 +232,7 @@ pub fn run() {
 
             // Set up System Tray menu (defaults to English, synced dynamically by frontend)
             let show_i = MenuItem::with_id(app, "show", "Show Widget", true, None::<&str>)?;
-            let quit_i = MenuItem::with_id(app, "quit", "Quit Toolkit", true, None::<&str>)?;
+            let quit_i = MenuItem::with_id(app, "quit", "Quit HoverVitals", true, None::<&str>)?;
             let menu = Menu::with_items(app, &[&show_i, &quit_i])?;
 
             app.manage(TrayMenuState {

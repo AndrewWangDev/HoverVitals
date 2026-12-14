@@ -1,6 +1,6 @@
 [package]
-name = "toolkit"
-version = "2.3.0"
+name = "hovervitals"
+version = "2.4.0"
 description = "A lightweight system status monitor for Windows"
 authors = ["Andrew Wang Dev <me@andrewwangdev.com>"]
 edition = "2021"
@@ -8,7 +8,7 @@ edition = "2021"
 # See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
 
 [lib]
-name = "toolkit_lib"
+name = "hovervitals_lib"
 crate-type = ["rlib"]
 
 [build-dependencies]

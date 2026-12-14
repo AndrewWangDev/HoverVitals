@@ -1,6 +1,6 @@
-# Contributing to Toolkit
+# Contributing to HoverVitals
 
-Thank you for your interest in contributing to Toolkit! As an open-source project, we welcome code contributions, bug reports, documentation updates, and architectural discussions.
+Thank you for your interest in contributing to HoverVitals! As an open-source project, we welcome code contributions, bug reports, documentation updates, and architectural discussions.
 
 ## Code of Conduct
 
@@ -18,8 +18,8 @@ By participating in this project, you agree to abide by our [Code of Conduct](CO
 ### Local Environment
 1. Fork and clone the repository:
    ```bash
-   git clone https://github.com/<your-username>/Monitor_Tool.git
-   cd Monitor_Tool
+   git clone https://github.com/<your-username>/HoverVitals.git
+   cd HoverVitals
    ```
 2. Install frontend dependencies:
    ```bash

@@ -3,7 +3,7 @@
 A lightweight, native always-on-top Windows system monitor built with **Tauri v2**, **Rust**, **React 19**, **TypeScript**, and **Tailwind CSS v4**.
 
 <p align="center">
-  <img src="docs/preview.png" alt="Toolkit Preview" width="380" />
+  <img src="docs/preview.png" alt="HoverVitals Preview" width="380" />
 </p>
 
 ## Features
@@ -31,8 +31,8 @@ A lightweight, native always-on-top Windows system monitor built with **Tauri v2
 ### Local Setup
 
 ```bash
-git clone https://github.com/AndrewWangDev/Monitor_Tool.git
-cd Monitor_Tool
+git clone https://github.com/AndrewWangDev/HoverVitals.git
+cd HoverVitals
 npm install
 npm run tauri dev
 ```

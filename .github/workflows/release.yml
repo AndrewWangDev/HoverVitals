@@ -42,7 +42,7 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         with:
           tagName: ${{ github.ref_name }}
-          releaseName: "Toolkit ${{ github.ref_name }}"
+          releaseName: "HoverVitals ${{ github.ref_name }}"
           releaseBody: "See repository commits for changes in ${{ github.ref_name }}."
           releaseDraft: true
           prerelease: false
